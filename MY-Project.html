@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY-Project</title>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+</head>
+<body style="background-color: black; color: white;">
+    <style>
+        .box{
+    height: 100px;
+    width: 100px;
+    border: 2px solid white;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin: 10px;
+    font-weight: bold;
+
+
+}
+
+input{
+    padding: 8px;
+    margin-top: 20px;
+   
+}
+button{
+    padding: 8px 15px;
+    margin-left: 10px;
+
+}
+body{
+    font-family: Arial;
+    text-align: center;
+    margin-top: 40px;
+}
+
+    </style>
+    <h1 id="suraj">Hello</h1>
+    <!-- <div class="box" onclick="changeColor(this,'red')">red</div>
+    <div class="box" onclick="changeColor(this,'blue')">blue</div>
+    <div class="box" onclick="changeColor(this,'green')">green</div>
+    <div class="box" onclick="changeColor(this,'yellow')">yellow</div> -->
+
+     <div class="box" onclick="toggleColor(this,'red')">red</div>
+    <div class="box" onclick="toggleColor(this,'blue')">blue</div>
+    <div class="box" onclick="toggleColor(this,'green')">green</div>
+    <div class="box" onclick="toggleColor(this,'yellow')">yellow</div>
+    <br><br>
+
+    <input type="text" id="nameInput" placeholder="Enter your name">
+    <button onclick="surajUser()">Please Enter</button>
+
+
+    <!-- <script src="script.js"></script> -->
+    <script>
+        // console.log(document.body);
+   // const bodyBackground = document.body;
+  // bodyBackground.style.backgroundColor = "green"
+
+ // const box4 = document.getElementById('box-4')
+ // console.log(box4);
+ function surajUser(){
+    let name = 
+    document.getElementById("nameInput").value;
+    document.getElementById("suraj").innerText= "Hello," + name;
+
+}
+
+// function changeColor(element,color){
+//     element.style.backgroundColor = color;
+// }
+
+function toggleColor(element,color){
+    if(element.style.backgroundColor === color){
+        element.style.backgroundColor = "transparent";//revome
+    } else{
+        element.style.backgroundColor = color;//fill color
+    }
+}
+    </script>
+    
+</body>
+</html>
